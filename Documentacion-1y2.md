@@ -1,5 +1,11 @@
 # Documentación de prácticas: Git y GitHub
 
+**Alumno**:Franco Molina Javier
+**Profesor**:Diego Alberto Bollas Paredes
+**Materia:** Fundamentos de ING. de Software
+**Semestre**:5 Semestre
+**Carrera**:ING. Sistemas Computacionales
+
 # 1. Introducción
 
 En estas dos prácticas se trabajó con Git y GitHub para aprender a administrar proyectos mediante el control de versiones. Se realizaron operaciones como crear repositorios, guardar cambios, consultar historiales, trabajar con ramas y colaborar mediante solicitudes de extracción (*Pull Requests*).
